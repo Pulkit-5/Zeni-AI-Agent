@@ -1,0 +1,383 @@
+/* =========================
+   GLOBAL
+========================= */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(99, 102, 241, 0.16),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 85% 65%,
+            rgba(168, 85, 247, 0.13),
+            transparent 32%
+        ),
+        #090b12;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+
+/* =========================
+   STREAMLIT CLEANUP
+========================= */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    background: transparent !important;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+section[data-testid="stSidebar"] {
+    background:
+        linear-gradient(
+            180deg,
+            #0d101b 0%,
+            #090b12 100%
+        );
+
+    border-right: 1px solid rgba(255,255,255,0.07);
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6366f1,
+            #a855f7
+        );
+
+    box-shadow:
+        0 0 25px rgba(99,102,241,0.35);
+}
+
+.brand-name {
+    font-size: 21px;
+    font-weight: 700;
+    color: white;
+}
+
+.brand-subtitle {
+    font-size: 11px;
+    color: #7d8498;
+    margin-top: 2px;
+}
+
+.sidebar-section {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #6f768a;
+    margin: 20px 0 12px 0;
+}
+
+.system-item {
+    color: #d1d5db;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.online-dot {
+    display: inline-block;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #22c55e;
+
+    box-shadow:
+        0 0 10px rgba(34,197,94,0.8);
+
+    margin-right: 8px;
+}
+
+
+/* =========================
+   SIDEBAR BUTTON
+========================= */
+
+section[data-testid="stSidebar"] div.stButton > button {
+    min-height: 48px;
+
+    border-radius: 13px;
+
+    border: 1px solid rgba(139,92,246,0.25);
+
+    background:
+        rgba(99,102,241,0.08);
+
+    color: #e5e7eb;
+
+    transition: all 0.2s ease;
+}
+
+section[data-testid="stSidebar"] div.stButton > button:hover {
+    border-color: rgba(139,92,246,0.7);
+
+    background:
+        rgba(99,102,241,0.16);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   ZENI HEADER
+========================= */
+
+.zeni-header {
+    text-align: center;
+    padding-top: 25px;
+}
+
+.zeni-orb {
+    width: 92px;
+    height: 92px;
+
+    margin: 0 auto;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #ffffff 0%,
+            #c4b5fd 12%,
+            #8b5cf6 32%,
+            #6366f1 55%,
+            #312e81 100%
+        );
+
+    box-shadow:
+        0 0 30px rgba(99,102,241,0.7),
+        0 0 80px rgba(139,92,246,0.35);
+
+    animation: zeniPulse 3s infinite ease-in-out;
+}
+
+.orb-core {
+    width: 25px;
+    height: 25px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.85);
+
+    filter: blur(5px);
+
+    box-shadow:
+        0 0 25px white;
+}
+
+@keyframes zeniPulse {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+.zeni-name {
+    margin-top: 18px;
+
+    font-size: 42px;
+    font-weight: 800;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ffffff,
+            #c4b5fd,
+            #60a5fa
+        );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.zeni-subtitle {
+    margin-top: 2px;
+
+    color: #8b93a7;
+
+    font-size: 15px;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    margin-top: 15px;
+
+    padding: 6px 12px;
+
+    border-radius: 999px;
+
+    color: #86efac;
+
+    font-size: 11px;
+
+    background: rgba(34,197,94,0.07);
+
+    border: 1px solid rgba(34,197,94,0.18);
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #22c55e;
+
+    box-shadow:
+        0 0 10px #22c55e;
+}
+
+
+/* =========================
+   QUICK ACTIONS
+========================= */
+
+.section-title {
+    margin-top: 42px;
+    margin-bottom: 13px;
+
+    color: #cbd5e1;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+div.stButton > button {
+    min-height: 65px;
+
+    border-radius: 17px;
+
+    border: 1px solid rgba(255,255,255,0.07);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(20,24,38,0.9),
+            rgba(15,18,30,0.8)
+        );
+
+    color: #e5e7eb;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+div.stButton > button:hover {
+    transform: translateY(-3px);
+
+    border-color: rgba(139,92,246,0.65);
+
+    box-shadow:
+        0 12px 35px rgba(99,102,241,0.15);
+}
+
+
+/* =========================
+   CHAT
+========================= */
+
+[data-testid="stChatMessage"] {
+    border-radius: 18px;
+
+    border: 1px solid rgba(255,255,255,0.05);
+
+    background:
+        rgba(17,20,31,0.65);
+
+    margin-bottom: 12px;
+
+    padding: 12px 18px;
+}
+
+
+/* =========================
+   CHAT INPUT
+========================= */
+
+[data-testid="stChatInput"] {
+    border-radius: 20px !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    background: rgba(15, 18, 28, 0.95) !important;
+
+    border: 1px solid rgba(139, 92, 246, 0.35) !important;
+
+    border-radius: 18px !important;
+
+    color: white !important;
+
+    /* Fix text spacing */
+    padding: 15px 55px 15px 20px !important;
+
+    line-height: 1.5 !important;
+
+    min-height: 52px !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #8b93a7 !important;
+
+    opacity: 1 !important;
+}
+
+[data-testid="stChatInput"] textarea:focus {
+    border-color: #8b5cf6 !important;
+
+    box-shadow:
+        0 0 25px rgba(139, 92, 246, 0.15) !important;
+}
