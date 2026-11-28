@@ -3,24 +3,24 @@
 ========================= */
 
 .stApp {
-    background:
-        radial-gradient(
-            circle at 15% 20%,
-            rgba(99, 102, 241, 0.16),
-            transparent 30%
-        ),
-        radial-gradient(
-            circle at 85% 65%,
-            rgba(168, 85, 247, 0.13),
-            transparent 32%
-        ),
-        #090b12;
+  background:
+      radial-gradient(
+          circle at 15% 20%,
+          rgba(0, 113, 144, 0.16),
+          transparent 30%
+      ),
+      radial-gradient(
+          circle at 85% 65%,
+          rgba(128, 38, 38, 0.14),
+          transparent 32%
+      ),
+      #0b1113;
 }
 
 .block-container {
-    max-width: 1200px;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+  max-width: 1200px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 
 
@@ -29,15 +29,15 @@
 ========================= */
 
 #MainMenu {
-    visibility: hidden;
+  visibility: hidden;
 }
 
 footer {
-    visibility: hidden;
+  visibility: hidden;
 }
 
 header {
-    background: transparent !important;
+  background: transparent !important;
 }
 
 
@@ -46,86 +46,86 @@ header {
 ========================= */
 
 section[data-testid="stSidebar"] {
-    background:
-        linear-gradient(
-            180deg,
-            #0d101b 0%,
-            #090b12 100%
-        );
+  background:
+      linear-gradient(
+          180deg,
+          #0d1719 0%,
+          #0b1113 100%
+      );
 
-    border-right: 1px solid rgba(255,255,255,0.07);
+  border-right: 1px solid rgba(0,113,144,0.18);
 }
 
 .sidebar-brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
 }
 
 .brand-icon {
-    width: 38px;
-    height: 38px;
+  width: 38px;
+  height: 38px;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    border-radius: 12px;
+  border-radius: 12px;
 
-    color: white;
+  color: #0b1113;
 
-    background:
-        linear-gradient(
-            135deg,
-            #6366f1,
-            #a855f7
-        );
+  background:
+      linear-gradient(
+          135deg,
+          #eeb480,
+          #007190
+      );
 
-    box-shadow:
-        0 0 25px rgba(99,102,241,0.35);
+  box-shadow:
+      0 0 25px rgba(0,113,144,0.35);
 }
 
 .brand-name {
-    font-size: 21px;
-    font-weight: 700;
-    color: white;
+  font-size: 21px;
+  font-weight: 700;
+  color: #eeb480;
 }
 
 .brand-subtitle {
-    font-size: 11px;
-    color: #7d8498;
-    margin-top: 2px;
+  font-size: 11px;
+  color: #7fa9ad;
+  margin-top: 2px;
 }
 
 .sidebar-section {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    color: #6f768a;
-    margin: 20px 0 12px 0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing:1.5px;
+  color: #837e31;
+  margin: 20px 0 12px 0;
 }
 
 .system-item {
-    color: #d1d5db;
-    font-size: 14px;
-    margin-bottom: 12px;
+  color: #d9d5cb;
+  font-size: 14px;
+  margin-bottom: 12px;
 }
 
 .online-dot {
-    display: inline-block;
+  display: inline-block;
 
-    width: 8px;
-    height: 8px;
+  width: 8px;
+  height: 8px;
 
-    border-radius: 50%;
+  border-radius: 50%;
 
-    background: #22c55e;
+  background: #eeb480;
 
-    box-shadow:
-        0 0 10px rgba(34,197,94,0.8);
+  box-shadow:
+      0 0 10px rgba(238,180,128,0.8);
 
-    margin-right: 8px;
+  margin-right: 8px;
 }
 
 
@@ -134,27 +134,27 @@ section[data-testid="stSidebar"] {
 ========================= */
 
 section[data-testid="stSidebar"] div.stButton > button {
-    min-height: 48px;
+  min-height: 48px;
 
-    border-radius: 13px;
+  border-radius: 13px;
 
-    border: 1px solid rgba(139,92,246,0.25);
+  border: 1px solid rgba(238,180,128,0.30);
 
-    background:
-        rgba(99,102,241,0.08);
+  background:
+      rgba(238,180,128,0.08);
 
-    color: #e5e7eb;
+  color: #eeb480;
 
-    transition: all 0.2s ease;
+  transition: all 0.2s ease;
 }
 
 section[data-testid="stSidebar"] div.stButton > button:hover {
-    border-color: rgba(139,92,246,0.7);
+  border-color: rgba(238,180,128,0.70);
 
-    background:
-        rgba(99,102,241,0.16);
+  background:
+      rgba(238,180,128,0.16);
 
-    transform: translateY(-1px);
+  transform: translateY(-1px);
 }
 
 
@@ -163,120 +163,120 @@ section[data-testid="stSidebar"] div.stButton > button:hover {
 ========================= */
 
 .zeni-header {
-    text-align: center;
-    padding-top: 25px;
+  text-align: center;
+  padding-top: 25px;
 }
 
 .zeni-orb {
-    width: 92px;
-    height: 92px;
+  width: 85px;
+  height: 85px;
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    border-radius: 50%;
+  border-radius: 50%;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    background:
-        radial-gradient(
-            circle at 35% 30%,
-            #ffffff 0%,
-            #c4b5fd 12%,
-            #8b5cf6 32%,
-            #6366f1 55%,
-            #312e81 100%
-        );
+  background:
+      radial-gradient(
+          circle at 35% 30%,
+          #eeb480 0%,
+          #d59b72 12%,
+          #007190 35%,
+          #007190 55%,
+          #802626 100%
+      );
 
-    box-shadow:
-        0 0 30px rgba(99,102,241,0.7),
-        0 0 80px rgba(139,92,246,0.35);
+  box-shadow:
+      0 0 30px rgba(0,113,144,0.7),
+      0 0 80px rgba(128,38,38,0.35);
 
-    animation: zeniPulse 3s infinite ease-in-out;
+  animation: zeniPulse 3s infinite ease-in-out;
 }
 
 .orb-core {
-    width: 25px;
-    height: 25px;
+  width: 25px;
+  height: 25px;
 
-    border-radius: 50%;
+  border-radius: 50%;
 
-    background: rgba(255,255,255,0.85);
+  background: rgba(238,180,128,0.9);
 
-    filter: blur(5px);
+  filter: blur(5px);
 
-    box-shadow:
-        0 0 25px white;
+  box-shadow:
+      0 0 25px #eeb480;
 }
 
 @keyframes zeniPulse {
 
-    0%, 100% {
-        transform: scale(1);
-    }
+  0%, 100% {
+      transform: scale(1);
+  }
 
-    50% {
-        transform: scale(1.06);
-    }
+  50% {
+      transform: scale(1.06);
+  }
 }
 
 .zeni-name {
-    margin-top: 18px;
+  margin-top: 18px;
 
-    font-size: 42px;
-    font-weight: 800;
+  font-size: 42px;
+  font-weight: 800;
 
-    background:
-        linear-gradient(
-            90deg,
-            #ffffff,
-            #c4b5fd,
-            #60a5fa
-        );
+  background:
+      linear-gradient(
+          90deg,
+          #eeb480,
+          #007190,
+          #eeb480
+      );
 
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .zeni-subtitle {
-    margin-top: 2px;
+  margin-top: 2px;
 
-    color: #8b93a7;
+  color: #7fa9ad;
 
-    font-size: 15px;
+  font-size: 15px;
 }
 
 .status {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
 
-    margin-top: 15px;
+  margin-top: 15px;
 
-    padding: 6px 12px;
+  padding: 6px 12px;
 
-    border-radius: 999px;
+  border-radius: 999px;
 
-    color: #86efac;
+  color: #eeb480;
 
-    font-size: 11px;
+  font-size: 11px;
 
-    background: rgba(34,197,94,0.07);
+  background: rgba(0,113,144,0.08);
 
-    border: 1px solid rgba(34,197,94,0.18);
+  border: 1px solid rgba(238,180,128,0.2);
 }
 
 .status-dot {
-    width: 7px;
-    height: 7px;
+  width: 7px;
+  height: 7px;
 
-    border-radius: 50%;
+  border-radius: 50%;
 
-    background: #22c55e;
+  background: #eeb480;
 
-    box-shadow:
-        0 0 10px #22c55e;
+  box-shadow:
+      0 0 10px #eeb480;
 }
 
 
@@ -285,44 +285,44 @@ section[data-testid="stSidebar"] div.stButton > button:hover {
 ========================= */
 
 .section-title {
-    margin-top: 42px;
-    margin-bottom: 13px;
+  margin-top: 42px;
+  margin-bottom: 13px;
 
-    color: #cbd5e1;
+  color: #eeb480;
 
-    font-size: 14px;
-    font-weight: 600;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 div.stButton > button {
-    min-height: 65px;
+  min-height: 65px;
 
-    border-radius: 17px;
+  border-radius: 17px;
 
-    border: 1px solid rgba(255,255,255,0.07);
+  border: 1px solid rgba(238,180,128,0.12);
 
-    background:
-        linear-gradient(
-            135deg,
-            rgba(20,24,38,0.9),
-            rgba(15,18,30,0.8)
-        );
+  background:
+      linear-gradient(
+          135deg,
+          rgba(13,27,30,0.92),
+          rgba(10,18,20,0.85)
+      );
 
-    color: #e5e7eb;
+  color: #eeb480;
 
-    transition:
-        transform 0.2s ease,
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
+  transition:
+      transform 0.2s ease,
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
 }
 
 div.stButton > button:hover {
-    transform: translateY(-3px);
+  transform: translateY(-3px);
 
-    border-color: rgba(139,92,246,0.65);
+  border-color: rgba(238,180,128,0.65);
 
-    box-shadow:
-        0 12px 35px rgba(99,102,241,0.15);
+  box-shadow:
+      0 12px 35px rgba(238,180,128,0.20);
 }
 
 
@@ -331,16 +331,16 @@ div.stButton > button:hover {
 ========================= */
 
 [data-testid="stChatMessage"] {
-    border-radius: 18px;
+  border-radius: 18px;
 
-    border: 1px solid rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,113,144,0.08);
 
-    background:
-        rgba(17,20,31,0.65);
+  background:
+      rgba(13,22,24,0.7);
 
-    margin-bottom: 12px;
+  margin-bottom: 12px;
 
-    padding: 12px 18px;
+  padding: 12px 18px;
 }
 
 
@@ -349,35 +349,89 @@ div.stButton > button:hover {
 ========================= */
 
 [data-testid="stChatInput"] {
-    border-radius: 20px !important;
+  border-radius: 20px !important;
 }
 
 [data-testid="stChatInput"] textarea {
-    background: rgba(15, 18, 28, 0.95) !important;
+  background: rgba(9, 18, 20, 0.95) !important;
 
-    border: 1px solid rgba(139, 92, 246, 0.35) !important;
+  border: 1px solid rgba(0, 113, 144, 0.4) !important;
 
-    border-radius: 18px !important;
+  border-radius: 18px !important;
 
-    color: white !important;
+  color: #eeb480 !important;
 
-    /* Fix text spacing */
-    padding: 15px 55px 15px 20px !important;
+  /* Fix text spacing */
+  padding: 15px 55px 15px 20px !important;
 
-    line-height: 1.5 !important;
+  line-height: 1.5 !important;
 
-    min-height: 52px !important;
+  min-height: 52px !important;
 }
 
 [data-testid="stChatInput"] textarea::placeholder {
-    color: #8b93a7 !important;
+  color: #7fa9ad !important;
 
-    opacity: 1 !important;
+  opacity: 1 !important;
 }
 
 [data-testid="stChatInput"] textarea:focus {
-    border-color: #8b5cf6 !important;
+  border-color: #eeb480 !important;
+
+  box-shadow:
+      0 0 25px rgba(0, 113, 144, 0.2) !important;
+}
+/* =========================
+   ZENI CHAT AVATAR
+========================= */
+
+[data-testid="stChatMessageAvatarAssistant"] {
+    width: 25px !important;
+    height: 25px !important;
+    border-radius: 50% !important;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #eeb480 0%,
+            #d59b72 12%,
+            #007190 35%,
+            #007190 55%,
+            #802626 100%
+        ) !important;
 
     box-shadow:
-        0 0 25px rgba(139, 92, 246, 0.15) !important;
+        0 0 15px rgba(0,113,144,0.7),
+        0 0 35px rgba(128,38,38,0.35) !important;
+
+    position: relative !important;
+}
+
+/* Remove Streamlit robot */
+[data-testid="stChatMessageAvatarAssistant"] > * {
+    display: none !important;
+}
+
+/* Orb core */
+[data-testid="stChatMessageAvatarAssistant"]::after {
+    content: "";
+
+    position: absolute;
+
+    width: 10px;
+    height: 10px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background: rgba(238,180,128,0.9);
+
+    filter: blur(2px);
+
+    box-shadow:
+        0 0 10px #eeb480;
 }

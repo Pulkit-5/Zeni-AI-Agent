@@ -94,7 +94,7 @@ else:
 
 if prompt:
 
-    with st.chat_message("user"):
+    with st.chat_message("user", avatar="ui/assets/user_avatar.png"):
         st.markdown(prompt)
 
     st.session_state.messages.append({

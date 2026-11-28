@@ -103,7 +103,11 @@ def render_quick_actions():
             st.rerun()
 
     with col2:
-        if st.button("▶️  YouTube", use_container_width=True):
+        if st.button(
+                "YouTube",
+                icon=":material/youtube_activity:",
+                use_container_width=True
+        ):
             st.session_state.quick_action_prompt = (
                 "Find some useful YouTube videos for me."
             )
