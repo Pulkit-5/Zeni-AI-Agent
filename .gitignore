@@ -17,6 +17,8 @@ credentials.json
 *.db
 *.sqlite
 *.sqlite3
+database/*.db-shm
+database/*.db-wal
 
 # Python cache
 __pycache__/
