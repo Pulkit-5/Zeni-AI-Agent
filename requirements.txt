@@ -7,3 +7,4 @@ google-auth-oauthlib
 ddgs
 youtube-transcript-api
 greenlet
+sqlalchemy
