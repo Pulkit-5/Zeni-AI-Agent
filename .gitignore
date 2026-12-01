@@ -7,6 +7,8 @@ env/
 # Environment variables / secrets
 .env
 .env.*
+.envrc
+.envrc.*
 
 # Google credentials
 calender_credentials.json

@@ -331,16 +331,22 @@ div.stButton > button:hover {
 ========================= */
 
 [data-testid="stChatMessage"] {
-  border-radius: 18px;
+    border-radius: 14px;
 
-  border: 1px solid rgba(0,113,144,0.08);
+    border: 1px solid rgba(0,113,144,0.08);
 
-  background:
-      rgba(13,22,24,0.7);
+    background: rgba(13,22,24,0.7);
 
-  margin-bottom: 12px;
+    margin-bottom: 6px !important;
 
-  padding: 12px 18px;
+    padding: 6px 14px !important;
+
+    gap: 8px !important;
+}
+
+/* Reduce spacing inside messages */
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] {
+    margin-bottom: 0 !important;
 }
 
 
@@ -434,4 +440,127 @@ div.stButton > button:hover {
 
     box-shadow:
         0 0 10px #eeb480;
+}
+
+.spotify-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: rgba(30, 215, 96, 0.08);
+    border: 1px solid rgba(30, 215, 96, 0.25);
+}
+
+.spotify-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #1ed760;
+    box-shadow: 0 0 8px rgba(30, 215, 96, 0.7);
+}
+
+.spotify-title {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.spotify-subtitle {
+    font-size: 11px;
+    opacity: 0.6;
+}
+
+.tool-status {
+    font-size: 13px;
+    opacity: 0.65;
+    padding: 4px 0 8px 2px;
+    font-style: italic;
+}
+/* =========================
+   TOKEN USAGE
+========================= */
+
+/* Token usage */
+.token-usage {
+    font-size: 11px;
+    color: #7fa9ad;
+    opacity: 0.65;
+    margin-top: 2px !important;
+}
+
+/* =========================
+   TOOL STATUS
+========================= */
+
+.tool-status {
+    font-size: 13px;
+    color: #7fa9ad;
+    opacity: 0.7;
+    padding: 4px 0 8px 2px;
+    font-style: italic;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 1rem;
+    }
+
+    .zeni-header {
+        padding-top: 15px;
+    }
+
+    .zeni-orb {
+        width: 65px;
+        height: 65px;
+    }
+
+    .zeni-name {
+        font-size: 34px;
+    }
+
+    .zeni-subtitle {
+        font-size: 13px;
+    }
+
+    [data-testid="stChatMessage"] {
+        padding: 6px 10px !important;
+        margin-bottom: 5px !important;
+    }
+
+    [data-testid="stChatInput"] textarea {
+        padding: 12px 45px 12px 15px !important;
+        min-height: 48px !important;
+    }
+
+    .section-title {
+        margin-top: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .zeni-name {
+        font-size: 30px;
+    }
+
+    .zeni-subtitle {
+        font-size: 12px;
+    }
+
+    .status {
+        font-size: 10px;
+        padding: 5px 10px;
+    }
+
+    [data-testid="stChatMessage"] {
+        border-radius: 12px;
+    }
 }

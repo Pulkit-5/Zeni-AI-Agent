@@ -1,5 +1,6 @@
 import streamlit as st
 from pathlib import Path
+from spotify_auth import get_authorization_url
 
 
 def load_css():
@@ -25,6 +26,44 @@ def render_sidebar():
 
         st.divider()
 
+        ##spotify connect button
+
+        # Spotify
+
+        if st.session_state.spotify_token is None:
+
+            if st.button(
+                    "Connect Spotify",
+                    use_container_width=True
+            ):
+                url, state = get_authorization_url(
+                    st.session_state.session_id
+                )
+
+                st.session_state.spotify_state = state
+
+                st.markdown(
+                    f'<meta http-equiv="refresh" content="0; url={url}">',
+                    unsafe_allow_html=True
+                )
+
+        else:
+
+            st.html("""
+            <div class="spotify-status">
+                <span class="spotify-dot"></span>
+                <div>
+                    <div class="spotify-title">Spotify Connected</div>
+                    <div class="spotify-subtitle">Ready to control playback</div>
+                </div>
+            </div>
+            """)
+            if st.button("Disconnect Spotify", use_container_width=True):
+                st.session_state.spotify_token = None
+                st.rerun()
+
+        ## new chat button
+
         if st.button("＋  New Chat", use_container_width=True):
             st.session_state.messages = []
             st.session_state.session_id = str(__import__("uuid").uuid4())
@@ -42,6 +81,7 @@ def render_sidebar():
         st.markdown("📅  Google Calendar")
         st.markdown("🧮  Calculator")
         st.markdown("🎞️  Giphy")
+        st.markdown("🎵  Spotify")
 
         st.html('<div class="sidebar-section">SYSTEM</div>')
 
